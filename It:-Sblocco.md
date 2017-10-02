@@ -2,6 +2,7 @@ Per sbloccare il modem,sfrutteremo un exploit nella pagina diagnostica-ping (htt
 
 Questo exploit è stato fixato nella versione 1.0.4 (TODO: di preciso quale?)
 
+Attenzione, questa procedura è da esperti. Se non si è esperto, usare il tool per Windows.  
 Si può usare il tool di Adeltax a https://repository.ilpuntotecnicoeadsl.com/files/Ansuel/AGTEF/AGTEF%20Unlocker.exe
 
 Oppure eseguire lo sblocco manualmente, scrivendo i seguenti comandi, uno alla volta, preceduti da :::::::; nel campo "Indirizzo IP" e lanciando il comando "Invia una richiesta Ping" (nb: le linee precedute da # sono commenti)  
