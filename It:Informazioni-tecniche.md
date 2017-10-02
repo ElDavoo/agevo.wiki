@@ -48,3 +48,23 @@ https://pastebin.com/adPXbuER
 
 Configurazione del kernel:  
 https://github.com/ElDavoo/agevo/blob/master/config  
+
+root@modemtim:~# cat /proc/mtd /proc/partitions  
+dev:    size   erasesize  name  
+mtd0: 10000000 00020000 "brcmnand.0"  
+mtd1: 02c60000 00020000 "rootfs"  
+mtd2: 05920000 00020000 "rootfs_data"  
+mtd3: 05000000 00020000 "bank_1"  
+mtd4: 05000000 00020000 "bank_2"  
+mtd5: 00020000 00020000 "eripv2"  
+mtd6: 00040000 00020000 "rawstorage"  
+major minor  #blocks  name  
+  
+  31        0     262144 mtdblock0  
+  31        1      45440 mtdblock1  
+  31        2      91264 mtdblock2  
+  31        3      81920 mtdblock3  
+  31        4      81920 mtdblock4  
+  31        5        128 mtdblock5  
+  31        6        256 mtdblock6  
+root@modemtim:~#   
