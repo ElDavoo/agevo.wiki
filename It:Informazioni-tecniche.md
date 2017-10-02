@@ -46,3 +46,5 @@ Serial		: 0000000000000000
 Un bel bootlog:  
 https://pastebin.com/adPXbuER
 
+Configurazione del kernel:  
+https://github.com/ElDavoo/agevo/blob/master/config  
