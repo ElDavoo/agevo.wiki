@@ -6,19 +6,19 @@ Si può usare il tool a https://www.ilpuntotecnicoeadsl.com/sblocco-smart-modem-
 
 Oppure eseguire lo sblocco manualmente, scrivendo i seguenti comandi, uno alla volta, preceduti da :::::::; nel campo "Indirizzo IP" e lanciando il comando "Invia una richiesta Ping" (nb: le linee precedute da # sono commenti)  
 #Questo comando attiva l'accesso al sistema come root  
-sed -i '1croot:x:0:0:root:/root:/bin/ash' /etc/passwd  
+`sed -i '1croot:x:0:0:root:/root:/bin/ash' /etc/passwd  `
 #Questo comando attiva la possibilità di loggarsi con ssh come utente root usando una password  
-uci set dropbear.@dropbear[0].RootPasswordAuth='on'  
+`uci set dropbear.@dropbear[0].RootPasswordAuth='on'  `
 #Questo comando attiva la possibilità di loggarsi con ssh usando una password  
-uci set dropbear.@dropbear[0].PasswordAuth='on'  
+`uci set dropbear.@dropbear[0].PasswordAuth='on'  `
 #Questo comando attiva il server ssh  
-uci set dropbear.@dropbear[0].enable='1'  
+`uci set dropbear.@dropbear[0].enable='1'  `
 #Questo comando salva a configurazione in modo che sia persistente  
-uci commit  
+`uci commit  `
 #Questo comando imposta la password di root a "root"  
-echo -e root root | passwd  
+`echo -e root root | passwd  `
 #Questo comando riavvia il server ssh. In alternativa è possibile riavviare tutto il modem nei classici modi oppure con reboot.  
-/etc/init.d/dropbear restart  
+`/etc/init.d/dropbear restart  `
 
 
 
