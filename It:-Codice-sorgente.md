@@ -1,0 +1,2 @@
+Al momento non è disponibile il codice sorgente ufficiale, anche se un utente l'ha richiesto, ma non si sa se technicolor deciderà di rimuovere alcuni file di broadcom.
+Ci sono in giro i codici di molte board simili, TODO: Metterli qua
