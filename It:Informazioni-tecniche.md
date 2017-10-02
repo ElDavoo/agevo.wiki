@@ -41,3 +41,8 @@ CPU revision	: 1
 Hardware	: BCM963138
 Revision	: 0000
 Serial		: 0000000000000000
+
+
+Un bel bootlog:  
+https://pastebin.com/adPXbuER
+
