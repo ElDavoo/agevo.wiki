@@ -20,3 +20,4 @@ Aggiungere il seguente dopo la linea local status
     end  
   
 Riavviare  
+Gli script configureranno automaticamente uci, vlan e compagnia
