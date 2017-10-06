@@ -20,4 +20,22 @@ Aggiungere il seguente dopo la linea local status
     end  
   
 Riavviare  
-Gli script configureranno automaticamente uci, vlan e compagnia
+Se non va (molto probabile) eseguire:  
+uci delete ethernet.eth4.wan  
+uci delete network.waneth4   
+uci delete qos.eth4   
+uci set network.lan.ifname='eth0 eth1 eth2 eth3 eth4 eth5'
+uci commit  
+Riavviare di nuovo e dovrebbe andare 
+
+
+
+
+
+Credits a cicciokim1  
+Se fosse utile a qualcuno, ho individuato il problema che impedisce la registrazione voip su centralino 3cx (magari anche altri) dopo che si importa il file di configurazione.  
+Il problema è dovuto alla mancanza del campo User-Agent nell'header della richiesta di registrazione.  
+
+Per aggirare il problema è sufficiente editare il file di configurazione (esportato in chiaro) e aggiungere mmpbxrvsipnet.sip_net.user_agent='Modem' nella sezione [mmpbxrvsipnet.sip_net].  
+
+Purtroppo ad ogni esportazione del file di configurazione il campo va perduto e bisogna reinserirlo a mano.  
